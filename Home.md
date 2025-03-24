@@ -1,4 +1,3 @@
-Meine Webseite
 <!DOCTYPE html>
 <html>
 <head>
@@ -12,6 +11,8 @@ Meine Webseite
     <main>
         <img src="Lizenzfreie-Bilder-mit-CC0.jpg" alt="Beschreibung des Bildes" width="300">
         </a>
+
+![image](https://github.com/user-attachments/assets/18d3cf2b-0690-4e1d-9d27-b70fb65caa75)
         <p>Dies ist eine einfache HTML-Struktur.</p>
     </main>
 
@@ -20,5 +21,7 @@ Meine Webseite
     </footer>
 </body>
 </html>
-![Lizenzfreie-Bilder-mit-CC0](https://github.com/user-attachments/assets/c4210845-f99a-4e78-a73c-0680ec30e55b)
-Beschreibung: Strandbild   
+
+
+
+
