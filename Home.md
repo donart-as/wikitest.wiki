@@ -13,7 +13,7 @@
         </a>
 
 ![image](https://github.com/user-attachments/assets/18d3cf2b-0690-4e1d-9d27-b70fb65caa75)
-        <p>Dies ist eine einfache HTML-Struktur.</p>
+        <p>Dies ist ein einfaches Strandbild.</p>
     </main>
 
     <footer>
